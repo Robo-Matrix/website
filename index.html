@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="RoboMatrix 团队的机器人与具身智能开源研究、论文和项目。">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
   <title>RoboMatrix · 团队与项目</title>
   <style>
     :root { color-scheme: light; --paper:#f7f6f1; --ink:#162e29; --line:#bfc9c0; --accent:#d7f181; }
@@ -15,8 +16,8 @@
     header, footer, nav, .links, figcaption { display:flex; align-items:center; }
     header, footer, figcaption { justify-content:space-between; }
     header { padding:19px 0; border-bottom:1px solid var(--line); }
-    .brand { font-weight:800; font-size:21px; letter-spacing:-.06em; text-decoration:none; }
-    .brand b { display:inline-block; background:var(--ink); color:var(--accent); font:700 15px/32px monospace; width:35px; text-align:center; margin-right:9px; }
+    .brand { display:inline-flex; align-items:center; gap:9px; font-weight:800; font-size:21px; letter-spacing:-.06em; text-decoration:none; }
+    .brand img { display:block; width:32px; height:32px; }
     nav, .links { gap:clamp(14px,2.5vw,34px); flex-wrap:wrap; }
     nav a { font-size:14px; text-decoration:none; }
     nav a:hover, .brand:hover { text-decoration:underline; }
@@ -44,13 +45,13 @@
       article { padding:24px; }
       header nav { gap:13px; }
     }
-    @media(max-width:420px) { .brand { font-size:17px; } .brand b { margin-right:5px; } nav a { font-size:12px; } }
+    @media(max-width:420px) { .brand { font-size:17px; gap:5px; } nav a { font-size:12px; } }
   </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <a class="brand" href="#team"><b aria-hidden="true">RM</b>RoboMatrix</a>
+    <a class="brand" href="#team"><img src="logo.svg" width="32" height="32" alt="">RoboMatrix</a>
     <nav aria-label="主导航"><a href="#team">团队介绍</a><a href="#projects">项目列表</a><a href="https://github.com/Robo-Matrix">GitHub ↗</a></nav>
   </header>
   <main>
