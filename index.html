@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="RoboMatrix 团队的机器人与具身智能开源研究、论文和项目。">
+  <title>RoboMatrix · 团队与项目</title>
+  <style>
+    :root { color-scheme: light; --paper:#f7f6f1; --ink:#162e29; --line:#bfc9c0; --accent:#d7f181; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 "DM Sans","PingFang SC","Microsoft YaHei",sans-serif; }
+    a { color:inherit; text-underline-offset:.25em; }
+    a:focus-visible { outline:3px solid #328b68; outline-offset:4px; }
+    .wrap { max-width:1344px; margin:auto; padding:0 clamp(20px,5vw,76px); }
+    header, footer, nav, .links, figcaption { display:flex; align-items:center; }
+    header, footer, figcaption { justify-content:space-between; }
+    header { padding:19px 0; border-bottom:1px solid var(--line); }
+    .brand { font-weight:800; font-size:21px; letter-spacing:-.06em; text-decoration:none; }
+    .brand b { display:inline-block; background:var(--ink); color:var(--accent); font:700 15px/32px monospace; width:35px; text-align:center; margin-right:9px; }
+    nav, .links { gap:clamp(14px,2.5vw,34px); flex-wrap:wrap; }
+    nav a { font-size:14px; text-decoration:none; }
+    nav a:hover, .brand:hover { text-decoration:underline; }
+    .hero { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:5%; padding:64px 0; }
+    .label, figcaption, footer { font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.03em; }
+    .label { margin:0 0 20px; color:#45645a; }
+    h1 { margin:0 0 22px; font-size:clamp(48px,6.8vw,98px); letter-spacing:-.078em; line-height:1; }
+    .intro { max-width:31em; margin:0; line-height:1.9; }
+    figure { margin:0; }
+    figure img { width:100%; height:auto; display:block; aspect-ratio:16/9; object-fit:cover; }
+    figcaption { padding:8px 0; color:#45645a; border-bottom:1px solid var(--line); }
+    .projects { border-top:1px solid var(--line); padding:32px 0 50px; }
+    .projects h2 { margin:0 0 22px; font-size:24px; }
+    article { display:grid; grid-template-columns:1fr 1.6fr; gap:6%; padding:32px; background:#16352f; color:#fafcf2; }
+    article .label { color:var(--accent); margin-bottom:8px; }
+    h3 { margin:0; font-size:clamp(30px,4vw,52px); line-height:1.15; letter-spacing:-.06em; }
+    article p { margin:0 0 20px; }
+    .links { gap:12px 24px; }
+    .links a { color:var(--accent); font-size:14px; }
+    footer { padding:16px 0 25px; border-top:1px solid var(--line); }
+    @media(max-width:720px) {
+      .hero, article { grid-template-columns:1fr; gap:24px; }
+      .hero { padding:34px 0; }
+      article { padding:24px; }
+      header nav { gap:13px; }
+    }
+    @media(max-width:420px) { .brand { font-size:17px; } .brand b { margin-right:5px; } nav a { font-size:12px; } }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#team"><b aria-hidden="true">RM</b>RoboMatrix</a>
+    <nav aria-label="主导航"><a href="#team">团队介绍</a><a href="#projects">项目列表</a><a href="https://github.com/Robo-Matrix">GitHub ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="team" aria-labelledby="team-title">
+      <div>
+        <p class="label" lang="en">ROBOTICS RESEARCH</p>
+        <h1 id="team-title">RoboMatrix</h1>
+        <p class="intro">我们关注机器人如何把任务指令变成现实环境中的动作。这里汇集团队在具身智能、机器人技能学习与任务规划方面的开源项目、实验演示和数据。</p>
+      </div>
+      <figure>
+        <img src="grasp.jpg" width="1100" height="618" alt="RoboMatrix 移动机器人伸出机械臂，在桌面上抓取物体">
+        <figcaption><span>RoboMatrix 抓取实验</span><span lang="en">Grasp object</span></figcaption>
+      </figure>
+    </section>
+    <section class="projects" id="projects" aria-labelledby="project-title">
+      <h2 id="project-title">项目列表</h2>
+      <article>
+        <div><p class="label">机器人学习 · 2024</p><h3>RoboMatrix</h3></div>
+        <div>
+          <p>以技能为中心的机器人任务规划与执行框架。机器人把长任务拆分为抓取、移动、放置等技能，再根据环境观察依次执行。</p>
+          <div class="links"><a href="https://robo-matrix.github.io/">论文主页 ↗</a><a href="https://github.com/WayneMao/RoboMatrix">源代码 ↗</a><a href="https://arxiv.org/abs/2412.00171">论文 ↗</a><a href="https://huggingface.co/datasets/WayneMao/RoboMatrix">数据集 ↗</a></div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer><span>RoboMatrix</span><a href="https://github.com/orgs/Robo-Matrix/repositories">浏览组织仓库 ↗</a></footer>
+</div>
+</body>
+</html>
