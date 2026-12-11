@@ -31,6 +31,7 @@
     .projects { border-top:1px solid var(--line); padding:32px 0 50px; }
     .projects h2 { margin:0 0 22px; font-size:24px; }
     article { display:grid; grid-template-columns:1fr 1.6fr; gap:6%; padding:32px; background:#16352f; color:#fafcf2; }
+    article + article { margin-top:16px; }
     article .label { color:var(--accent); margin-bottom:8px; }
     h3 { margin:0; font-size:clamp(30px,4vw,52px); line-height:1.15; letter-spacing:-.06em; }
     article p { margin:0 0 20px; }
@@ -71,6 +72,16 @@
         <div>
           <p>以技能为中心的机器人任务规划与执行框架。机器人把长任务拆分为抓取、移动、放置等技能，再根据环境观察依次执行。</p>
           <div class="links"><a href="https://robo-matrix.github.io/">论文主页 ↗</a><a href="https://github.com/Robo-Matrix/RoboMatrix">源代码 ↗</a><a href="https://arxiv.org/abs/2412.00171">论文 ↗</a><a href="https://huggingface.co/datasets/WayneMao/RoboMatrix">数据集 ↗</a></div>
+        </div>
+      </article>
+      <article>
+        <div><p class="label">三维点云检测</p><h3>PillarNeSt</h3></div>
+        <div>
+          <p>面向激光雷达点云的三维目标检测方法。通过扩展二维卷积骨干网络，并利用图像预训练权重，提高基于柱状表示的检测性能。</p>
+          <div class="links">
+            <a href="https://github.com/Robo-Matrix/PillarNeSt">源代码 ↗</a>
+            <a href="https://arxiv.org/abs/2311.17770">论文 ↗</a>
+          </div>
         </div>
       </article>
     </section>
