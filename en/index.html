@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Robotics and embodied AI research from RoboMatrix. Explore our papers, open-source code, and datasets.">
+  <link rel="icon" href="../logo.svg" type="image/svg+xml">
+  <title>RoboMatrix · Team and Projects</title>
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../site.css">
+  <link rel="alternate" hreflang="zh-CN" href="../">
+  <link rel="alternate" hreflang="en" href="./">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#team"><img src="../logo.svg" width="36" height="36" alt="">RoboMatrix</a>
+    <nav aria-label="Main navigation">
+      <a href="#team">Team</a>
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/Robo-Matrix">GitHub</a>
+      <a class="language-switch" href="../" lang="zh-CN" hreflang="zh-CN" aria-label="阅读中文版">中文</a>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" aria-pressed="false">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="team">
+      <div class="hero-content">
+        <h1>
+          <img class="wordmark-light" src="../wordmark.svg" width="568" height="68" alt="RoboMatrix">
+          <img class="wordmark-dark" src="../wordmark-dark.svg" width="568" height="68" alt="RoboMatrix">
+        </h1>
+        <p>We believe embodied AI should work in the real world. At RoboMatrix, we study how robots can understand human instructions, plan multi-step tasks, and adapt their actions as conditions change. We focus on vision–language–action (VLA) models, world models, Agentic OS, and robotic manipulation. We test our methods on physical robots and share our papers, open-source code, and experimental data.</p>
+        <dl class="team-details">
+          <dt>Core members</dt>
+          <dd>
+            Weiheng Zhong, Zihan Lan, and Haosheng Li
+            <p class="team-background">Some of our members have research or engineering experience at <span>Megvii</span>, <span>ByteDance Seed</span>, <span>Baidu</span>, and <span>LimX Dynamics</span>.</p>
+          </dd>
+          <dt>Collaborations</dt>
+          <dd>Weixin Mao · <a href="mailto:maowx2017@fuji.waseda.jp">maowx2017@fuji.waseda.jp</a></dd>
+        </dl>
+        <a href="#projects" class="cta-button">
+          Explore projects
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+      <figure class="hero-image">
+        <img src="../hero-grasp.jpg" width="1240" height="880" alt="A RoboMatrix mobile robot lifting a white object with its arm">
+        <figcaption>RoboMatrix grasping experiment on a physical robot</figcaption>
+      </figure>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="projects-header">
+        <h2>Projects</h2>
+        <p>Papers, open-source code, and datasets</p>
+      </div>
+
+      <ul class="timeline">
+        <li>
+          <article class="project">
+            <div class="project-head">
+              <h3>FluxVLA</h3>
+              <span class="venue">2026 Report</span>
+            </div>
+            <p class="project-description">An end-to-end VLA engineering platform covering data preparation through deployment on physical robots. It supports training and inference for OpenVLA, SmolVLA, GR00T, Pi0, and other models. LimX Dynamics released it as open source, with RoboMatrix core members leading and contributing to development.</p>
+            <div class="project-foot">
+              <ul class="tags" aria-label="Keywords"><li>VLA</li><li>WAM</li><li>Engineering platform</li></ul>
+              <div class="project-links">
+                <a href="https://fluxvla.limxdynamics.com/" class="project-link">Project page</a>
+                <a href="https://arxiv.org/pdf/2609.17210" class="project-link project-link--platform" aria-label="Technical report (arXiv)">
+                  <img class="project-link-icon" src="../arxiv-mark.png" width="16" height="16" alt="">
+                  <span>Tech report</span>
+                </a>
+                <a href="https://github.com/FluxVLA/FluxVLA" class="project-link project-link--platform" aria-label="Source code (GitHub)">
+                  <img class="project-link-icon project-link-icon--github" src="../github-mark.svg" width="16" height="16" alt="">
+                  <span>Code</span>
+                </a>
+                <button type="button" class="project-link bibtex-button" data-bib="fluxvla" aria-haspopup="dialog">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="project">
+            <div class="project-head">
+              <h3>Multi-GraspLLM</h3>
+              <span class="venue">CoRL 2026</span>
+            </div>
+            <p class="project-description">A unified framework that generates grasp poses for a range of robotic hands from natural-language instructions. The project also releases Multi-GraspSet, a large-scale dataset of grasps across multiple hand designs with contact annotations.</p>
+            <div class="project-foot">
+              <ul class="tags" aria-label="Keywords"><li>Multimodal LLMs</li><li>Grasp generation</li></ul>
+              <div class="project-links">
+                <a href="https://multi-graspllm.github.io/" class="project-link">Project page</a>
+                <a href="https://arxiv.org/abs/2412.08468" class="project-link project-link--platform">
+                  <img class="project-link-icon" src="../arxiv-mark.png" width="16" height="16" alt="">
+                  <span>arXiv</span>
+                </a>
+                <a href="https://huggingface.co/datasets/LHS-LHS/Multi-GraspSet" class="project-link project-link--platform" aria-label="Dataset (Hugging Face)">
+                  <img class="project-link-icon" src="../hugging-face-mark.svg" width="16" height="16" alt="">
+                  <span>Dataset</span>
+                </a>
+                <button type="button" class="project-link bibtex-button" data-bib="multigraspllm" aria-haspopup="dialog">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="project">
+            <div class="project-head">
+              <h3>ChemBot</h3>
+              <span class="venue">IROS 2026</span>
+            </div>
+            <p class="project-description">A robotics framework for automating chemistry labs. An agent breaks down tasks, a progress-aware VLA model executes them, and a two-layer memory stores successful procedures for retrieval and reuse in later tasks.</p>
+            <div class="project-foot">
+              <ul class="tags" aria-label="Keywords"><li>VLA</li><li>Agent</li><li>Long-term memory</li></ul>
+              <div class="project-links">
+                <a href="https://ieeexplore.ieee.org/abstract/document/11776438/" class="project-link">Paper</a>
+                <a href="https://arxiv.org/abs/2604.15671" class="project-link project-link--platform">
+                  <img class="project-link-icon" src="../arxiv-mark.png" width="16" height="16" alt="">
+                  <span>arXiv</span>
+                </a>
+                <button type="button" class="project-link bibtex-button" data-bib="chembot" aria-haspopup="dialog">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="project">
+            <div class="project-head">
+              <h3>BFA++</h3>
+              <span class="venue">RA-L 2026</span>
+            </div>
+            <p class="project-description">Dynamic visual token pruning for multi-view VLA models. It first retains task-relevant regions in each image, then selects the most informative camera views for the current task stage, improving inference speed and manipulation success rates.</p>
+            <div class="project-foot">
+              <ul class="tags" aria-label="Keywords"><li>VLA</li><li>Token pruning</li><li>Multi-view</li></ul>
+              <div class="project-links">
+                <a href="https://ieeexplore.ieee.org/abstract/document/11433770" class="project-link">Paper</a>
+                <a href="https://arxiv.org/abs/2602.20566" class="project-link project-link--platform">
+                  <img class="project-link-icon" src="../arxiv-mark.png" width="16" height="16" alt="">
+                  <span>arXiv</span>
+                </a>
+                <button type="button" class="project-link bibtex-button" data-bib="bfapp" aria-haspopup="dialog">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="project">
+            <div class="project-head">
+              <h3>BFA</h3>
+              <span class="venue">RA-L 2025</span>
+            </div>
+            <p class="project-description">A plug-and-play feature fusion strategy for fine-grained manipulation. A lightweight network estimates each camera view’s importance at the current task stage, then combines the views’ features by their weights before passing them to the policy network.</p>
+            <div class="project-foot">
+              <ul class="tags" aria-label="Keywords"><li>Multi-view fusion</li><li>Fine-grained manipulation</li></ul>
+              <div class="project-links">
+                <a href="https://ieeexplore.ieee.org/document/11080054/" class="project-link">Paper</a>
+                <a href="https://arxiv.org/abs/2502.11161" class="project-link project-link--platform">
+                  <img class="project-link-icon" src="../arxiv-mark.png" width="16" height="16" alt="">
+                  <span>arXiv</span>
+                </a>
+                <button type="button" class="project-link bibtex-button" data-bib="bfa" aria-haspopup="dialog">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="project">
+            <div class="project-head">
+              <h3>RoboMatrix</h3>
+              <span class="venue">2024 Report</span>
+            </div>
+            <p class="project-description">A skill-centric framework for robotic task planning and execution. The robot breaks long tasks into skills such as grasping, moving, and placing, then executes them in sequence based on observations of its surroundings.</p>
+            <div class="project-foot">
+              <ul class="tags" aria-label="Keywords"><li>Harness Agent</li><li>VLA</li><li>Mobile manipulation</li></ul>
+              <div class="project-links">
+                <a href="https://robo-matrix.github.io/" class="project-link">Project page</a>
+                <a href="https://arxiv.org/abs/2412.00171" class="project-link project-link--platform">
+                  <img class="project-link-icon" src="../arxiv-mark.png" width="16" height="16" alt="">
+                  <span>arXiv</span>
+                </a>
+                <a href="https://github.com/Robo-Matrix/RoboMatrix" class="project-link project-link--platform" aria-label="Source code (GitHub)">
+                  <img class="project-link-icon project-link-icon--github" src="../github-mark.svg" width="16" height="16" alt="">
+                  <span>Code</span>
+                </a>
+                <a href="https://huggingface.co/datasets/WayneMao/RoboMatrix" class="project-link project-link--platform" aria-label="Dataset (Hugging Face)">
+                  <img class="project-link-icon" src="../hugging-face-mark.svg" width="16" height="16" alt="">
+                  <span>Dataset</span>
+                </a>
+                <button type="button" class="project-link bibtex-button" data-bib="robomatrix" aria-haspopup="dialog">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="project">
+            <div class="project-head">
+              <h3>PillarNeSt</h3>
+              <span class="venue">IEEE T-IV 2024</span>
+            </div>
+            <p class="project-description">A 3D object detection method for LiDAR point clouds. It scales a 2D convolutional backbone and uses image-pretrained weights to improve detection with pillar-based representations.</p>
+            <div class="project-foot">
+              <ul class="tags" aria-label="Keywords"><li>3D point cloud detection</li><li>Backbone</li></ul>
+              <div class="project-links">
+                <a href="https://ieeexplore.ieee.org/document/10495196/" class="project-link">Paper</a>
+                <a href="https://arxiv.org/abs/2311.17770" class="project-link project-link--platform">
+                  <img class="project-link-icon" src="../arxiv-mark.png" width="16" height="16" alt="">
+                  <span>arXiv</span>
+                </a>
+                <a href="https://github.com/Robo-Matrix/PillarNeSt" class="project-link project-link--platform" aria-label="Source code (GitHub)">
+                  <img class="project-link-icon project-link-icon--github" src="../github-mark.svg" width="16" height="16" alt="">
+                  <span>Code</span>
+                </a>
+                <button type="button" class="project-link bibtex-button" data-bib="pillarnest" aria-haspopup="dialog">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="project">
+            <div class="project-head">
+              <h3>ADriver-I</h3>
+              <time datetime="2023">2023</time>
+            </div>
+            <p class="project-description">A general world model for autonomous driving. It interleaves visual features and control signals as vision–action pairs. A large multimodal model predicts the current controls, and a diffusion model generates future frames, allowing the system to keep driving in the world it generates.</p>
+            <div class="project-foot">
+              <ul class="tags" aria-label="Keywords"><li>World models</li><li>Autonomous driving</li></ul>
+              <div class="project-links">
+                <a href="https://arxiv.org/abs/2311.13549" class="project-link project-link--platform">
+                  <img class="project-link-icon" src="../arxiv-mark.png" width="16" height="16" alt="">
+                  <span>arXiv</span>
+                </a>
+                <button type="button" class="project-link bibtex-button" data-bib="adriver" aria-haspopup="dialog">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>© RoboMatrix</span>
+    <a href="https://github.com/orgs/Robo-Matrix/repositories">Browse all repositories</a>
+  </footer>
+</div>
+
+<dialog class="bibtex-dialog" id="bibtex-dialog" aria-labelledby="bibtex-title">
+  <h2 id="bibtex-title">BibTeX</h2>
+  <pre id="bibtex-text" tabindex="0"></pre>
+  <div class="bibtex-actions">
+    <button type="button" id="bibtex-close">Close</button>
+    <button type="button" class="bibtex-copy" id="bibtex-copy" data-copied="Copied" data-copy-fallback="Selected. Press Ctrl/⌘ + C to copy.">Copy BibTeX</button>
+  </div>
+</dialog>
+<script src="../site.js"></script>
+</body>
+</html>
