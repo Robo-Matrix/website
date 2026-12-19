@@ -92,12 +92,36 @@
         </li>
 
         <li>
-          <article class="project">
+          <article class="project" id="multi-graspllm">
             <div class="project-head">
               <h3>Multi-GraspLLM</h3>
               <span class="venue">CoRL 2026</span>
             </div>
-            <p class="project-description">根据自然语言指令，为多种机械手生成符合语义的抓取姿态。论文发表后，我们开源了 Multi-GraspLLM-Pro，提供 0.8B、2B 和 4B 三种规模的模型权重。配套数据集 Multi-GraspSet-16M-pro 覆盖 6 万个物体，包含 1,603 万条经过物理验证的抓取样本。</p>
+            <p class="project-description">根据自然语言指令，为不同类型的机械手生成符合语义的抓取姿态。</p>
+            <section class="project-release" aria-labelledby="multigraspllm-pro">
+              <div>
+                <h4 id="multigraspllm-pro">Multi-GraspLLM-Pro</h4>
+                <p>采用全新模型架构，提供 0.8B、2B 和 4B 三种规模的模型权重。</p>
+                <div class="project-links">
+                  <a href="https://github.com/Robo-Matrix/Multi-GraspLLM-Pro" class="project-link project-link--platform" aria-label="Pro 代码（GitHub）">
+                    <img class="project-link-icon project-link-icon--github" src="github-mark.svg" width="16" height="16" alt="">
+                    <span>代码</span>
+                  </a>
+                  <a href="https://huggingface.co/datasets/RoboMatrix/Multi-GraspSet-16M-pro" class="project-link project-link--platform" aria-label="Multi-GraspSet-16M-pro 数据集（Hugging Face）">
+                    <img class="project-link-icon" src="hugging-face-mark.svg" width="16" height="16" alt="">
+                    <span>数据集</span>
+                  </a>
+                  <a href="https://huggingface.co/lhslhslhs/Multi-GraspLLM-Pro" class="project-link project-link--platform" aria-label="Pro 模型（Hugging Face）">
+                    <img class="project-link-icon" src="hugging-face-mark.svg" width="16" height="16" alt="">
+                    <span>模型</span>
+                  </a>
+                </div>
+              </div>
+              <figure class="release-scale">
+                <div class="grasp-count">50 万 <span>→</span> <strong>1,603 万</strong></div>
+                <figcaption>物理仿真验证的抓取样本 · 覆盖 59,532 个物体</figcaption>
+              </figure>
+            </section>
             <div class="project-foot">
               <ul class="tags" aria-label="关键词"><li>多模态大模型</li><li>抓取生成</li></ul>
               <div class="project-links">
@@ -109,18 +133,6 @@
                 <a href="https://huggingface.co/datasets/LHS-LHS/Multi-GraspSet" class="project-link project-link--platform" aria-label="原版数据（Hugging Face）">
                   <img class="project-link-icon" src="hugging-face-mark.svg" width="16" height="16" alt="">
                   <span>原版数据</span>
-                </a>
-                <a href="https://github.com/Robo-Matrix/Multi-GraspLLM-Pro" class="project-link project-link--platform" aria-label="Pro 代码（GitHub）">
-                  <img class="project-link-icon project-link-icon--github" src="github-mark.svg" width="16" height="16" alt="">
-                  <span>Pro 代码</span>
-                </a>
-                <a href="https://huggingface.co/datasets/RoboMatrix/Multi-GraspSet-16M-pro" class="project-link project-link--platform" aria-label="Pro 数据（Hugging Face）">
-                  <img class="project-link-icon" src="hugging-face-mark.svg" width="16" height="16" alt="">
-                  <span>Pro 数据</span>
-                </a>
-                <a href="https://huggingface.co/lhslhslhs/Multi-GraspLLM-Pro" class="project-link project-link--platform" aria-label="Pro 模型（Hugging Face）">
-                  <img class="project-link-icon" src="hugging-face-mark.svg" width="16" height="16" alt="">
-                  <span>Pro 模型</span>
                 </a>
                 <button type="button" class="project-link bibtex-button" data-bib="multigraspllm" aria-haspopup="dialog">BibTeX</button>
               </div>

@@ -297,7 +297,7 @@ nav .language-switch {
 }
 :root[data-theme="dark"] .project-link-icon--github { filter: invert(1); }
 .project-link:hover { color: var(--primary-dark); }
-.project-link:first-child {
+.project-foot .project-link:first-child {
   padding: 0 14px;
   border: 1px solid var(--line);
   color: var(--primary-dark);
@@ -305,9 +305,73 @@ nav .language-switch {
   font-weight: 700;
   text-decoration: none;
 }
-.project-link:first-child:hover { border-color: var(--primary-dark); }
+.project-foot .project-link:first-child:hover { border-color: var(--primary-dark); }
 .bibtex-button { padding: 0; border: 0; background: none; font-family: inherit; cursor: pointer; }
 .bibtex-button:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+
+.project-release {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 8px 24px;
+  align-items: center;
+  margin: 22px 0 18px;
+  padding: 18px 0 10px;
+  border-block: 1px solid var(--line);
+}
+.project-release h4 {
+  font-size: 20px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+.project-release p {
+  margin: 4px 0;
+  color: var(--text-muted);
+  font-size: 15px;
+  text-wrap: pretty;
+}
+.project-release .project-links { gap: 0 20px; }
+.project-release .project-link {
+  color: var(--primary-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+.project-release .project-link:hover { text-decoration: underline; }
+.release-scale {
+  text-align: center;
+  padding: 6px 0;
+  margin-bottom: 8px;
+  border-left: 1px solid var(--line);
+}
+.release-scale figcaption {
+  color: var(--text-muted);
+  font-size: 14px;
+  text-wrap: balance;
+}
+.grasp-count {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 14px;
+  font-size: clamp(21px, 2.2vw, 26px);
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  color: var(--text-muted);
+}
+.grasp-count strong {
+  color: var(--primary-dark);
+  font-size: 1.5em;
+  letter-spacing: -0.045em;
+}
+.grasp-count span { align-self: center; color: var(--primary); }
+@media (max-width: 860px) {
+  .project-release { grid-template-columns: 1fr; }
+  .release-scale { border-left: 0; background: var(--tint); padding: 16px 6px; }
+  .project-release .project-links { gap: 0 12px; }
+  .grasp-count { gap: 8px; font-size: clamp(17px, 5.5vw, 22px); }
+}
 
 /* BibTeX 弹窗 */
 .bibtex-dialog {

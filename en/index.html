@@ -92,12 +92,36 @@
         </li>
 
         <li>
-          <article class="project">
+          <article class="project" id="multi-graspllm">
             <div class="project-head">
               <h3>Multi-GraspLLM</h3>
               <span class="venue">CoRL 2026</span>
             </div>
-            <p class="project-description">Multi-GraspLLM generates grasp poses for different robotic hands from natural-language instructions. Building on the original paper, we released Multi-GraspLLM-Pro with model weights in three sizes (0.8B, 2B, and 4B). The accompanying Multi-GraspSet-16M-pro dataset contains 16.03 million physically verified grasps across 60,000 objects.</p>
+            <p class="project-description">Multi-GraspLLM turns natural language instructions into grasp poses for different robotic hands.</p>
+            <section class="project-release" aria-labelledby="multigraspllm-pro">
+              <div>
+                <h4 id="multigraspllm-pro">Multi-GraspLLM-Pro</h4>
+                <p>A new model architecture with 0.8B, 2B, and 4B checkpoints.</p>
+                <div class="project-links">
+                  <a href="https://github.com/Robo-Matrix/Multi-GraspLLM-Pro" class="project-link project-link--platform" aria-label="Pro code (GitHub)">
+                    <img class="project-link-icon project-link-icon--github" src="../github-mark.svg" width="16" height="16" alt="">
+                    <span>Code</span>
+                  </a>
+                  <a href="https://huggingface.co/datasets/RoboMatrix/Multi-GraspSet-16M-pro" class="project-link project-link--platform" aria-label="Multi-GraspSet-16M-pro dataset (Hugging Face)">
+                    <img class="project-link-icon" src="../hugging-face-mark.svg" width="16" height="16" alt="">
+                    <span>Dataset</span>
+                  </a>
+                  <a href="https://huggingface.co/lhslhslhs/Multi-GraspLLM-Pro" class="project-link project-link--platform" aria-label="Pro models (Hugging Face)">
+                    <img class="project-link-icon" src="../hugging-face-mark.svg" width="16" height="16" alt="">
+                    <span>Models</span>
+                  </a>
+                </div>
+              </div>
+              <figure class="release-scale">
+                <div class="grasp-count">500K <span>→</span> <strong>16.03M</strong></div>
+                <figcaption>Physically verified grasps across 59,532 objects</figcaption>
+              </figure>
+            </section>
             <div class="project-foot">
               <ul class="tags" aria-label="Keywords"><li>Multimodal LLMs</li><li>Grasp generation</li></ul>
               <div class="project-links">
@@ -109,18 +133,6 @@
                 <a href="https://huggingface.co/datasets/LHS-LHS/Multi-GraspSet" class="project-link project-link--platform" aria-label="Original data (Hugging Face)">
                   <img class="project-link-icon" src="../hugging-face-mark.svg" width="16" height="16" alt="">
                   <span>Original data</span>
-                </a>
-                <a href="https://github.com/Robo-Matrix/Multi-GraspLLM-Pro" class="project-link project-link--platform" aria-label="Pro code (GitHub)">
-                  <img class="project-link-icon project-link-icon--github" src="../github-mark.svg" width="16" height="16" alt="">
-                  <span>Pro code</span>
-                </a>
-                <a href="https://huggingface.co/datasets/RoboMatrix/Multi-GraspSet-16M-pro" class="project-link project-link--platform" aria-label="Pro data (Hugging Face)">
-                  <img class="project-link-icon" src="../hugging-face-mark.svg" width="16" height="16" alt="">
-                  <span>Pro data</span>
-                </a>
-                <a href="https://huggingface.co/lhslhslhs/Multi-GraspLLM-Pro" class="project-link project-link--platform" aria-label="Pro models (Hugging Face)">
-                  <img class="project-link-icon" src="../hugging-face-mark.svg" width="16" height="16" alt="">
-                  <span>Pro models</span>
                 </a>
                 <button type="button" class="project-link bibtex-button" data-bib="multigraspllm" aria-haspopup="dialog">BibTeX</button>
               </div>
