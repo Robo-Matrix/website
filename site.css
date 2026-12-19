@@ -132,6 +132,11 @@ nav .language-switch {
 .team-details dd { color: var(--text-muted); }
 .team-background { margin-top: 5px; }
 .team-background span { white-space: nowrap; }
+.team-background:lang(zh) { text-wrap: pretty; }
+@media (min-width: 561px) {
+  .team-details:lang(zh) { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+  .team-details:lang(zh) dt + dd + dt { margin-top: 7px; }
+}
 .team-details a {
   color: var(--primary-dark);
   text-decoration: underline;
